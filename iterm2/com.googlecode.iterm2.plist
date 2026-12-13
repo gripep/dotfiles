@@ -750,7 +750,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0x7f-0x100000-0x33</key>
+		<key>0x7f-0x100000-0x33-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>11</integer>
@@ -761,7 +761,7 @@
 			<key>Version</key>
 			<integer>1</integer>
 		</dict>
-		<key>0x7f-0x80000-0x33</key>
+		<key>0x7f-0x80000-0x33-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>11</integer>
@@ -793,7 +793,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf702-0x280000-0x7b</key>
+		<key>0xf702-0x280000-0x7b-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>10</integer>
@@ -818,7 +818,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf703-0x280000-0x7c</key>
+		<key>0xf703-0x280000-0x7c-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>10</integer>
@@ -890,6 +890,8 @@
 	<false/>
 	<key>HotkeyMigratedFromSingleToMulti</key>
 	<true/>
+	<key>LeftTabBarWidth</key>
+	<real>205</real>
 	<key>New Bookmarks</key>
 	<array>
 		<dict>
@@ -1767,7 +1769,7 @@
 			</array>
 			<key>Keyboard Map</key>
 			<dict>
-				<key>0xf702-0x280000-0x7b</key>
+				<key>0xf702-0x280000-0x7b-0x1</key>
 				<dict>
 					<key>Action</key>
 					<integer>10</integer>
@@ -1778,7 +1780,7 @@
 					<key>Version</key>
 					<integer>1</integer>
 				</dict>
-				<key>0xf703-0x280000-0x7c</key>
+				<key>0xf703-0x280000-0x7c-0x1</key>
 				<dict>
 					<key>Action</key>
 					<integer>10</integer>
@@ -2638,6 +2640,8 @@
 			<false/>
 			<key>Shortcut</key>
 			<string></string>
+			<key>Show Rich Tab Content</key>
+			<true/>
 			<key>Silence Bell</key>
 			<false/>
 			<key>Sync Title</key>
@@ -2722,8 +2726,12 @@
 	<true/>
 	<key>SoundForEsc</key>
 	<false/>
+	<key>StatusBarPosition</key>
+	<integer>0</integer>
 	<key>TabStyleWithAutomaticOption</key>
 	<integer>3</integer>
+	<key>TabViewType</key>
+	<integer>2</integer>
 	<key>VisualIndicatorForEsc</key>
 	<false/>
 	<key>findMode_iTerm</key>
